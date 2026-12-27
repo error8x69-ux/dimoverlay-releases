@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="DimOverlay dunkelt gezielt helle HUD-Elemente und andere Bildschirmbereiche unter Windows ab.">
+<title>DimOverlay – Gezielt abdunkeln</title>
+<style>
+:root{color-scheme:dark;--bg:#0e1518;--panel:#172226;--line:#2a3c41;--text:#f2f7f5;--muted:#a9bdbb;--mint:#adf2d4}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 "Segoe UI",system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.25em}a:focus-visible{outline:2px solid var(--mint);outline-offset:5px;border-radius:4px}
+.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+header{border-bottom:1px solid var(--line)}nav,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 0}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:750;text-decoration:none}.mark{width:24px;height:24px;border:2px solid var(--mint);border-radius:7px;box-shadow:inset -6px -6px 0 #72ab94}
+.navlink{color:var(--muted);font-size:.92rem}.hero{padding:90px 0 76px;display:grid;grid-template-columns:1.04fr 1fr;gap:52px;align-items:center}
+.eyebrow{font-size:.8rem;color:var(--mint);letter-spacing:.13em;text-transform:uppercase;font-weight:700}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(2.6rem,6.2vw,5.1rem);letter-spacing:-.07em;line-height:1.04;margin:14px 0 22px}
+h1 span{color:var(--mint)}h2{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.12;letter-spacing:-.045em}
+p{color:var(--muted)}.lead{max-width:48ch;font-size:1.1rem}.links{display:flex;flex-wrap:wrap;gap:10px;margin:27px 0 12px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 16px;border:1px solid var(--line);border-radius:9px;font-weight:650;text-decoration:none}
+.primary{background:var(--mint);color:#11251d;border-color:transparent}.primary:hover{background:#d0ffea}.secondary:hover{background:var(--panel)}small{color:var(--muted)}
+figure{margin:0}.screen{position:relative;min-height:315px;overflow:hidden;border:1px solid #536e6c;border-radius:18px;background:radial-gradient(ellipse at 68% 0%,#456e69,transparent 58%),linear-gradient(145deg,#2c4a4b,#132729 65%,#0d1d21)}
+.terrain{position:absolute;inset:23% -10% -12%;background:#213c3a;clip-path:polygon(0 61%,18% 44%,33% 48%,59% 16%,65% 12%,85% 47%,100% 44%,100% 100%,0 100%)}
+.terrain.near{inset:44% -12% -12%;background:#172d2c;transform:scaleX(-1)}.mock-menu,.target,.level{position:absolute}
+.mock-menu{top:18px;left:50%;transform:translateX(-50%);white-space:nowrap;display:flex;gap:10px;align-items:center;background:#101b1f;padding:5px 9px;border:1px solid #576d69;border-radius:7px;font-size:.73rem;color:#d9e7e2}
+.mock-menu strong{color:#152620;background:var(--mint);border-radius:4px;padding:1px 5px}
+.target{right:7%;bottom:10%;width:30%;height:34%;border:1px solid var(--mint);border-radius:5px;background:repeating-linear-gradient(45deg,#4b726d 0 1px,transparent 1px 13px),#244441;box-shadow:inset 0 0 0 100px #091a1a99}
+.target i{position:absolute;width:7px;height:7px;background:var(--mint);border:1px solid #172e28}.target i:nth-child(1){left:-4px;top:-4px}.target i:nth-child(2){right:-4px;top:-4px}.target i:nth-child(3){left:-4px;bottom:-4px}.target i:nth-child(4){right:-4px;bottom:-4px}
+.level{left:7%;bottom:11%;width:34%;height:5px;background:#a5c4aa80;border-radius:2px}figcaption{text-align:center;color:var(--muted);font-size:.8rem;margin-top:8px}
+.section{border-top:1px solid var(--line);padding:48px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:20px}.card h3{margin-bottom:6px;line-height:1.3}
+kbd{font:inherit;padding:1px 5px;border:1px solid #4b6367;border-radius:5px;color:var(--text);white-space:nowrap}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:52px 0 42px;gap:30px}.grid{grid-template-columns:1fr}.section{padding:36px 0}.screen{min-height:230px}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Hauptnavigation"><a class="brand" href="./"><span class="mark" aria-hidden="true"></span>DimOverlay</a><a class="navlink" href="https://github.com/error8x69-ux/dimoverlay-releases/releases">Versionen auf GitHub</a></nav></header>
+<main class="wrap">
+  <section class="hero" aria-labelledby="headline">
+    <div><p class="eyebrow">Windows 10 und 11 · x64</p>
+      <h1 id="headline">Helle Anzeigen.<br><span>Gezielt gedimmt.</span></h1>
+      <p class="lead">Dunkle die Minimap, HUD-Elemente und andere helle Bildschirmbereiche ab. Zeichne Bereiche direkt im Spiel und speichere sie im passenden Profil.</p>
+      <div class="links">
+        <a class="button primary" href="https://github.com/error8x69-ux/dimoverlay-releases/releases/latest/download/DimOverlay-x64.msi">Windows-Installer</a>
+        <a class="button secondary" href="https://github.com/error8x69-ux/dimoverlay-releases/releases/latest/download/DimOverlay-windows-x64.zip">Portable ZIP</a>
+      </div>
+      <small>Aktuelle Version von GitHub · Download ohne Anmeldung</small>
+    </div>
+    <figure>
+      <div class="screen" aria-hidden="true"><div class="terrain"></div><div class="terrain near"></div><div class="mock-menu">Neu <span>Erkennen</span> <span>Text/Symbol</span> <strong>Fertig</strong></div><div class="level"></div><div class="target"><i></i><i></i><i></i><i></i></div></div>
+      <figcaption>Schematische Vorschau mit ausgewählter Minimap</figcaption>
+    </figure>
+  </section>
+  <section class="section" aria-labelledby="features"><h2 id="features">Was du abdunkeln kannst</h2>
+    <div class="grid">
+      <article class="card"><h3>Einzelne Bereiche</h3><p>Ziehe einen Kasten und passe Dimmung, Farbe und Kanten an. Außerhalb des Editors gehen Klicks an das Spiel.</p></article>
+      <article class="card"><h3>Schrift und Symbole</h3><p>Wähle kontrastreiche Elemente aus. Die Konturmaske lässt Lücken frei und erfasst die Form zum Zeitpunkt der Auswahl.</p></article>
+      <article class="card"><h3>Profile pro Spiel</h3><p>Ordne deine Bereiche einem Spiel zu. DimOverlay wählt das passende Profil, sobald das Spiel im Vordergrund ist.</p></article>
+    </div>
+  </section>
+  <section class="section" aria-labelledby="start"><h2 id="start">Im Spiel loslegen</h2>
+    <div class="grid">
+      <article class="card"><h3>Installieren und starten</h3><p>Öffne das MSI oder entpacke die ZIP vollständig und starte DimOverlay.</p></article>
+      <article class="card"><h3>Editor öffnen</h3><p>Wechsle ins randlose Spielfenster und drücke <kbd>Strg</kbd> + <kbd>Alt</kbd> + <kbd>F9</kbd>.</p></article>
+      <article class="card"><h3>Bereich einstellen</h3><p>Ziehe ein Rechteck oder starte <strong>Erkennen</strong>. Klicke anschließend auf <strong>Fertig</strong>.</p></article>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>DimOverlay</span><a href="https://github.com/error8x69-ux/dimoverlay-releases">Downloads und Hinweise auf GitHub</a></footer>
+</body>
+</html>
