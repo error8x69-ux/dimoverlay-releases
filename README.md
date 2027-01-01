@@ -1,5 +1,7 @@
 # DimOverlay für Windows
 
+**[Zur DimOverlay-Landingpage](https://error8x69-ux.github.io/dimoverlay-releases/)**
+
 DimOverlay dunkelt ausgewählte Bildschirmbereiche ab, etwa die Minimap oder die Lebensanzeige im Spiel. Du kannst Bereiche selbst zeichnen oder die Erkennung starten. Profile lassen sich einzelnen Spielen zuordnen.
 
 **[Installer für Windows 10/11 x64](https://github.com/error8x69-ux/dimoverlay-releases/releases/latest/download/DimOverlay-x64.msi)** · [Portable ZIP](https://github.com/error8x69-ux/dimoverlay-releases/releases/latest/download/DimOverlay-windows-x64.zip) · [Versionen und SHA-256-Prüfsummen](https://github.com/error8x69-ux/dimoverlay-releases/releases)
