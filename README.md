@@ -1,19 +1,34 @@
-# DimOverlay für Windows
+<div align="center">
 
-**[Zur DimOverlay-Landingpage](https://error8x69-ux.github.io/dimoverlay-releases/)**
+# DimOverlay
 
-DimOverlay dunkelt ausgewählte Bildschirmbereiche ab, etwa die Minimap oder die Lebensanzeige im Spiel. Du kannst Bereiche selbst zeichnen oder die Erkennung starten. Profile lassen sich einzelnen Spielen zuordnen.
+**Helle Anzeigen. Gezielt gedimmt.**
 
-**[Installer für Windows 10/11 x64](https://github.com/error8x69-ux/dimoverlay-releases/releases/latest/download/DimOverlay-x64.msi)** · [Portable ZIP](https://github.com/error8x69-ux/dimoverlay-releases/releases/latest/download/DimOverlay-windows-x64.zip) · [Versionen und SHA-256-Prüfsummen](https://github.com/error8x69-ux/dimoverlay-releases/releases)
+Dunkle die Minimap, HUD-Elemente und andere helle Bildschirmbereiche ab.
+Zeichne direkt im Spiel und speichere deine Bereiche im passenden Profil.
 
-## Erste Schritte
+**[Windows-Installer herunterladen](https://github.com/error8x69-ux/dimoverlay-releases/releases/latest/download/DimOverlay-x64.msi)** · **[Portable ZIP herunterladen](https://github.com/error8x69-ux/dimoverlay-releases/releases/latest/download/DimOverlay-windows-x64.zip)**
 
-1. Beende eine laufende Version über das Traymenü und schließe die Einstellungen.
-2. Installiere das MSI für dein Windows-Konto und öffne DimOverlay über das Startmenü. Bei der portablen Version entpacke die gesamte ZIP und starte dimoverlay.exe.
-3. Verwende in Spielen den randlosen Fenstermodus. Mit Strg+Alt+F9 kannst du Bereiche bearbeiten. Strg+Alt+F12 blendet die Abdunklung aus.
+Windows 10 und 11 · x64 · Download ohne Anmeldung
+
+[Landingpage](https://error8x69-ux.github.io/dimoverlay-releases/) · [Versionshinweise](https://github.com/error8x69-ux/dimoverlay-releases/releases)
+
+</div>
+
+---
+
+## Was du abdunkeln kannst
+
+- **Einzelne Bereiche.** Ziehe einen Kasten und passe Dimmung, Farbe und Kanten an. Außerhalb des Editors gehen Klicks an das Spiel.
+- **Schrift und Symbole.** Wähle kontrastreiche Elemente aus. Die Konturmaske lässt Löcher und Zwischenräume frei und erfasst die Form zum Zeitpunkt der Auswahl.
+- **Profile pro Spiel.** Ordne deine Bereiche einem Spiel zu. Beim Wechsel ins Spiel lädt DimOverlay das passende Profil.
+
+## Im Spiel loslegen
+
+1. **Installieren und starten.** Öffne das MSI oder entpacke die ZIP vollständig und starte DimOverlay. Das Setup unterdrückt PC-Neustarts.
+2. **Editor öffnen.** Wechsle ins randlose Spielfenster und drücke **Strg+Alt+F9**.
+3. **Bereich einstellen.** Ziehe ein Rechteck oder starte **Erkennen** im Editor. Klicke anschließend auf **Fertig**.
 
 ## Updates
 
-Ab Version 0.1.1 fragt **Nach Updates suchen** die öffentliche GitHub-API ohne Anmeldung ab. Der Updater prüft die Größe und SHA-256-Prüfsumme der MSI vor dem Start des Windows Installers. Dein Profil bleibt lokal. Wenn du noch Version 0.1.0 hast, installiere das neue MSI einmal manuell.
-
-Die Pakete sind nicht digital signiert. Dieses Repository enthält die Downloads und die Anleitung.
+Wähle im Infobereich **Nach Updates suchen**. Das Setup schließt DimOverlay beim Update und startet es nach erfolgreicher Installation wieder. Deine Profile bleiben erhalten.
